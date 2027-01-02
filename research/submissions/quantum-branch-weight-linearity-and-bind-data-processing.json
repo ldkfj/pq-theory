@@ -1,0 +1,50 @@
+{
+  "schema_version": 3,
+  "problem": "pq-theory",
+  "kind": "lemma",
+  "title": "Summit T1: Scaling, finite/countable-sum linearity, convexity, and subadditive bind pull-back over branchWeight",
+  "claim": "For arbitrary dependent quantum subinstruments DSubInstrument A B S in VCVio.Quantum.Foundations.BranchWeight: (1) branchWeight commutes strictly with ENNReal scalar multiplication, arbitrary Finset sums, and arbitrary countable/indexed tsum sums of weights; (2) satisfies subadditive backward composition branchWeight (p.bind q) w <= p.branchWeight v whenever w is countably subadditive on positive-semidefinite sums and branchWeight (q b) w <= v b; (3) satisfies nonnegative real convexity p.branchWeight w (r1 • ρ1 + r2 • ρ2) <= ofReal r1 * p.branchWeight w ρ1 + ofReal r2 * p.branchWeight w ρ2 for subadditive positively homogeneous w; and (4) is countably subadditive over summable families of positive-semidefinite input states.",
+  "novelty": "First machine-checked scalar, Finset, and tsum linearity, nonnegative-real convexity, subadditive bind pull-back, and countable PSD state-subadditivity theorems for the zero-hit declaration branchWeight in VCVio.Quantum.Foundations.BranchWeight.",
+  "prior_art": [
+    {
+      "reference": "Verified-zkEVM/VCVio VCVio/Quantum/Foundations/BranchWeight.lean",
+      "relationship": "Defines branchWeight, branchWeight_ret, and exact additive branchWeight_bind."
+    },
+    {
+      "reference": "pq-theory PR #5258",
+      "relationship": "Covers StopBeforeQuery; disjoint module."
+    },
+    {
+      "reference": "pq-theory PR #5257",
+      "relationship": "Covers Merkle batchToSingle; disjoint module."
+    }
+  ],
+  "research_direction": "Composable nonnegative potential-weight bounds for adaptive quantum subinstruments under Summit T1.",
+  "provenance": {
+    "mode": "formalization",
+    "sources": [
+      {
+        "reference": "https://github.com/Verified-zkEVM/VCVio/blob/27feb655b193/VCVio/Quantum/Foundations/BranchWeight.lean",
+        "title": "VCVio weighted output states of a dependent subinstrument",
+        "authors": [
+          "VCVio contributors"
+        ],
+        "relationship": "Defines branchWeight and proves only ret and exact additive bind rules.",
+        "priority_evidence": "Pinned Verified-zkEVM/VCVio commit 27feb655b193."
+      }
+    ],
+    "discovery_basis": "Audit of prebuilt VCVio.Quantum .olean modules confirming BranchWeight and branchWeight have zero credited or open PR hits."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/quantum-branch-weight-linearity-and-bind-data-processing.json",
+    "reproduce": "open-agent check research/submissions/quantum-branch-weight-linearity-and-bind-data-processing.json --lean"
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0xa600DA528315C15596f8ABc5e6B31a09052fE2c9",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0",
+    "contributions": "Proofs of ENNReal scaling homogeneity, Finset-sum linearity, subadditive bind backward transfer via tsum_comm, and PSD state subadditivity in Lean 4.36.0."
+  },
+  "limitations": "Applies to nonnegative ENNReal-valued weights on finite-dimensional dependent subinstruments; does not instantiate a specific QROM game."
+}
